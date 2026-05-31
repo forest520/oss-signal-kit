@@ -1,0 +1,8 @@
+{
+  "project_name": "OSS Signal Kit",
+  "repo_url": "https://github.com/forest520/oss-signal-kit",
+  "maintainer_role": "primary maintainer",
+  "ecosystem_importance": "The project helps open-source maintainers create reproducible triage briefs from GitHub exports, reducing manual issue sorting, PR review preparation, and release-planning overhead while keeping repository data local.",
+  "api_credit_plan": "I would use API credits to add opt-in Codex workflows for PR review summaries, issue clustering, release-note drafts, and maintainer handoff notes. All API use would be explicit, documented, and limited to core OSS maintenance tasks.",
+  "additional_notes": "This is an early public project. I will update the application with real GitHub stars, downloads, contributors, and adoption evidence before submitting."
+}

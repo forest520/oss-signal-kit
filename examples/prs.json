@@ -1,0 +1,41 @@
+[
+  {
+    "number": 21,
+    "title": "Add release-note renderer",
+    "state": "OPEN",
+    "labels": [{"name": "enhancement"}],
+    "author": {"login": "contributor-c"},
+    "createdAt": "2026-05-15T08:20:00Z",
+    "updatedAt": "2026-05-25T07:45:00Z",
+    "isDraft": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "CLEAN",
+    "url": "https://github.com/example/oss-signal-kit/pull/21"
+  },
+  {
+    "number": 23,
+    "title": "Experiment with language packs",
+    "state": "OPEN",
+    "labels": [{"name": "i18n"}],
+    "author": {"login": "maintainer-a"},
+    "createdAt": "2026-05-28T08:20:00Z",
+    "updatedAt": "2026-05-30T07:45:00Z",
+    "isDraft": true,
+    "reviewDecision": "",
+    "mergeStateStatus": "UNKNOWN",
+    "url": "https://github.com/example/oss-signal-kit/pull/23"
+  },
+  {
+    "number": 18,
+    "title": "Add redaction command",
+    "state": "MERGED",
+    "labels": [{"name": "security"}],
+    "author": {"login": "contributor-b"},
+    "createdAt": "2026-05-01T08:20:00Z",
+    "updatedAt": "2026-05-07T07:45:00Z",
+    "isDraft": false,
+    "reviewDecision": "APPROVED",
+    "mergeStateStatus": "CLEAN",
+    "url": "https://github.com/example/oss-signal-kit/pull/18"
+  }
+]
